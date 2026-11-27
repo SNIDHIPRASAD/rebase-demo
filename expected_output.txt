@@ -1,0 +1,21 @@
+
+=== BEFORE: messy history ===
+* 3da67ff fix 3 typo stuff
+* 921dda8 wip again
+* 8d431e9 fix 2
+* 7bef073 fix 1
+* 0261e71 wip
+* 4ec7ebf Initial commit
+
+
+=== AFTER: clean history ===
+* c5d02f1 docs: document greeting module usage
+* fd17e43 feat: add greeting module with unit test
+* 4ec7ebf Initial commit
+
+=== DELIVERABLE: git log --oneline --graph ===
+* c5d02f1 docs: document greeting module usage
+* fd17e43 feat: add greeting module with unit test
+* 4ec7ebf Initial commit
+
+## feature/greeting
